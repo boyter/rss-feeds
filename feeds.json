@@ -10521,6 +10521,7 @@
 {"url": "https://anrceti.md/front/feed", "tags": ["region:europe", "topic:government", "topic:infrastructure", "type:institution"], "title": "Noutăţi"},
 {"url": "https://anrd.al/sq/feed/", "tags": ["region:europe", "topic:government", "type:institution"], "title": "ANRD"},
 {"url": "https://anre.md/feed", "tags": ["language:russian", "region:europe", "topic:government", "topic:infrastructure", "type:institution"], "title": "Agenţia Naţională pentru Reglementare în Energetică a Republicii Moldova"},
+{"url": "https://anriku.com/en/patterns/feed.xml", "tags": ["topic:data", "topic:infrastructure", "type:vendor-blog"]},
 {"url": "https://anrm.gov.ao/feed/", "tags": ["language:portuguese", "region:africa", "topic:government", "type:institution"], "title": "ANRM – ANGOLA"},
 {"url": "https://anro865554.substack.com/feed", "tags": ["topic:philosophy", "type:personal-blog"], "title": "The Existential Pulse"},
 {"url": "https://anroca.com.ar/rss/actualidad", "tags": ["language:spanish", "region:latin-america", "topic:news", "type:publication"], "title": "Rss | ANR"},
